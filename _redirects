@@ -1,0 +1,6 @@
+# Cloudflare Pages / Netlify style redirects
+/shop          /shop.html          301
+/custom        /custom.html        301
+/contact       /contact.html       301
+/who-we-are    /who-we-are.html     301
+/story         /who-we-are.html     301

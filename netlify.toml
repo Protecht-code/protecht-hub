@@ -1,0 +1,40 @@
+# Deploy: drag this folder to Netlify, or connect a git repo and set publish = "."
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[redirects]]
+  from = "/shop"
+  to = "/shop.html"
+  status = 301
+
+[[redirects]]
+  from = "/custom"
+  to = "/custom.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/who-we-are"
+  to = "/who-we-are.html"
+  status = 301
+
+[[redirects]]
+  from = "/story"
+  to = "/who-we-are.html"
+  status = 301
